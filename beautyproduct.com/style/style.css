@@ -1,0 +1,367 @@
+body{
+	background-image:url(../images/background.jpg);
+	background-repeat: no-repeat;
+	background-size:100% 810px;
+	padding:0px;
+	margin:0px;
+	background-attachment: fixed;
+}
+
+/*start nav coding*/
+nav{
+	width:100%;
+	height:250px;
+	background-color: rgba(0,0,0,0.6);
+	float:left;
+	box-sizing:border-box;
+	padding: 30px;
+}
+#welcome{
+	font-size:80px;
+	color: white;
+	text-align:center;
+	padding:0;
+	margin:0;
+}
+#menu{
+	width:750px;
+	height:70px;
+	box-sizing: border-box;
+	margin-top: 10px;
+}
+#nav-item{
+	width:20%;
+	height: 70px;
+	border-width: 2px;
+	border-style: solid;
+	border-color: white;
+	box-sizing: border-box;
+	text-align: center;
+}
+a{
+	color: white;
+	text-decoration: none;
+	font-family: sans-serif;
+	font-size: 20px;
+}
+
+/*end nav coding*/
+
+#homesection{
+	width:600px;
+	height:560px;
+	box-sizing: border-box;
+	float: right;
+	background-color: rgba(0,0,0,0.6);
+}
+
+#logo{
+	width:150px;
+	height: 150px;
+	box-sizing: border-box;
+	border-width:5px;
+	border-style: solid;
+	border-color: white;
+	margin-left: 90px;
+	margin-top:90px;
+}
+#logo-text{
+	padding: 0;
+	margin: 0;
+	font-family: Verdana;
+	color:white;
+	font-size:160px;
+	margin-top: -35px;
+}
+#domain{
+	margin: 0;
+	padding: 0;
+	color:white;
+	font-family: Verdana;
+	font-size: 40px;
+	text-align: center;
+	margin-left: 100px;
+}
+
+/*start login page section coding*/
+
+#domain_name{
+	margin:0;
+	padding: 0;
+	color: white;
+	text-align: center;
+	font-size: 60px;
+	font-family: sans-serif;
+
+}
+
+fieldset{
+	width:380px;
+	height:250px;
+	border-width:3px;
+	border-style:solid;
+	border-color:white;
+}
+
+#loginsection{
+	width:600px;
+	height:560px;
+	box-sizing: border-box;
+	float: right;
+	background-color: rgba(0,0,0,0.6);
+	padding: 80px;
+
+}
+
+legend{
+	font-family: century gothic;
+	color: white;
+	font-size: 30px;
+	font-weight: bold;
+}
+
+#login_form{
+	font-family: century gothic;
+	color: white;
+	font-size: 22px;
+}
+
+#username{
+	width:90%;
+	height: 30px;
+	background-color: inherit;
+	border: none;
+	border-width: 2px;
+	border-style: solid;
+	border-color: white;
+	margin-top:10px;
+	color:white;
+	font-size:18px;
+	margin-bottom: 20px;
+}
+
+#password{
+	width:90%;
+	height: 30px;
+	background-color: inherit;
+	border: none;
+	border-width: 2px;
+	border-style: solid;
+	border-color: white;
+	margin-top:10px;
+	color:white;
+	font-size:18px;
+}
+
+#submit{
+	float:right;
+	margin-top:30px;
+	width:70px;
+	height:30px;
+	font-weight: bold;
+	font-size: 15px;
+	background-color: inherit;
+	color: white;
+	border: none;
+	border-width: 3px;
+	border-color: white;
+	border-style: solid;
+	margin-right: -15px;
+}
+
+#contact{
+	font-size: 20px;
+	color:white;
+	font-style: normal;
+	font-family: century gothic;
+	line-height: 40px;
+}
+
+#productsection{
+	width:100%;
+	height:2610px;
+	border-width: 1px;
+	border-style:solid;
+	border-color:red;
+	box-sizing: border-box;
+	
+}
+
+#brands{
+	width:100%;
+    height:360px;
+	background-color:rgba(255, 255, 255, 0.5);
+	float:left;
+	box-sizing: border-box;
+}
+
+#brandh1{
+	text-align: center;
+	font-size: 40px;
+	font-family: century gothic;
+	margin-bottom: 0;
+}
+
+hr{
+	width:30%;
+	height:2px;
+	background-color: black;
+	margin-bottom: 40px;
+}
+#brandpic{
+	width:200px;
+	height:80px;
+	float:left;
+	border-width: 3px;
+	border-style: solid;
+	box-sizing: border-box;
+	border-color: black;
+	margin:34px;
+	margin-right: 0;
+	margin-right: 60px;
+	margin-top: 10px;
+	
+}
+
+#brandimg{
+	width:195px;
+	height:75px;
+}
+
+#search{
+	width:60%;
+	height:50px;
+	box-sizing: border-box;
+	float: left;
+	margin-left: 20%;
+	margin-right: 20%;
+	margin-top:20px;
+	border:none;
+	border-width: 1px;
+	border-style: solid;
+	border-color: #ccc;
+	font-size:18px;
+	padding-left: 30px;
+	background-image: url(../images/search.jpg);
+	background-size: 50px 50px;
+	background-repeat: no-repeat;
+	background-position: right;
+
+}
+
+#zest-products{
+	width:100%;
+	height:500px;
+	box-sizing: border-box;
+	background-color: rgba(0,0,0,0.6);
+	float: left;
+
+}
+
+#zest{
+	text-align: center;
+	color: white;
+	font-family: century gothic;
+	font-size: 35px;
+}
+
+#zest-product{
+	width:250px;
+	height: 300px;
+	border-width: 2px;
+	border-style: solid;
+	border-color: white;
+	float:left;
+	box-sizing: border-box;
+	margin:58px;
+}
+
+#dove-products{
+	width:100%;
+	height:500px;
+	box-sizing: border-box;
+	background-color: rgba(0,0,0,0.6);
+	float: left;
+
+}
+
+#dove{
+	text-align: center;
+	color: white;
+	font-family: century gothic;
+	font-size: 35px;
+}
+
+#dove-product{
+	width:250px;
+	height: 300px;
+	border-width: 2px;
+	border-style: solid;
+	border-color: white;
+	float:left;
+	box-sizing: border-box;
+	margin:58px;
+}
+
+#ponds-products{
+	width:100%;
+	height:500px;
+	box-sizing: border-box;
+	background-color: rgba(0,0,0,0.6);
+	float: left;
+
+}
+
+#ponds{
+	text-align: center;
+	color: white;
+	font-family: century gothic;
+	font-size: 35px;
+}
+
+#ponds-product{
+	width:250px;
+	height: 300px;
+	border-width: 2px;
+	border-style: solid;
+	border-color: white;
+	float:left;
+	box-sizing: border-box;
+	margin:58px;
+}
+
+#mamaearth-products{
+	width:100%;
+	height:500px;
+	box-sizing: border-box;
+	background-color: rgba(0,0,0,0.6);
+	float: left;
+
+}
+
+#mamaearth{
+	text-align: center;
+	color: white;
+	font-family: century gothic;
+	font-size: 35px;
+}
+
+#mamaearth-product{
+	width:250px;
+	height: 300px;
+	border-width: 2px;
+	border-style: solid;
+	border-color: white;
+	float:left;
+	box-sizing: border-box;
+	margin:58px;
+}
+
+footer{
+	width:100%;
+	height: 60px;
+	box-sizing: border-box;
+	float: left;
+	background-color: rgba(255,255,255,0.8);
+	text-align: center;
+}
